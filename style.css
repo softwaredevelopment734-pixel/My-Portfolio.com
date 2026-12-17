@@ -3166,3 +3166,102 @@ P
     }
 
 }
+/* ==========================================
+   MOBILE SKILLS - 3 / CHARACTER / 3 LAYOUT
+========================================== */
+
+@media screen and (max-width: 650px) {
+
+    .skills-layout {
+        display: grid !important;
+        grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+        gap: 18px 9px !important;
+        width: 100% !important;
+        padding: 15px 10px !important;
+        box-sizing: border-box !important;
+        align-items: center !important;
+    }
+
+    /* Make both skill columns part of one grid */
+    .left-skills,
+    .right-skills {
+        display: contents !important;
+    }
+
+    /* First and last three skill cards */
+    .skill-card {
+        width: 100% !important;
+        min-width: 0 !important;
+        min-height: 125px !important;
+        margin: 0 !important;
+        padding: 12px 4px !important;
+        box-sizing: border-box !important;
+        text-align: center !important;
+    }
+
+    .skill-icon {
+        font-size: 25px !important;
+    }
+
+    .skill-name {
+        font-size: 13px !important;
+        overflow-wrap: anywhere;
+    }
+
+    .skill-card p {
+        font-size: 10px !important;
+    }
+
+    /* Character in the middle full-width row */
+    .character-area {
+        grid-column: 1 / -1 !important;
+        grid-row: 2 !important;
+        width: 100% !important;
+        min-height: 330px !important;
+        margin: 5px auto !important;
+        display: flex !important;
+        justify-content: center !important;
+        align-items: center !important;
+        overflow: visible !important;
+    }
+
+    .character {
+        transform: scale(0.72) !important;
+        transform-origin: center center !important;
+    }
+
+    .character-message {
+        bottom: 0 !important;
+    }
+}
+
+/* Extra small phones */
+
+@media screen and (max-width: 380px) {
+
+    .skills-layout {
+        gap: 14px 6px !important;
+        padding: 12px 6px !important;
+    }
+
+    .skill-card {
+        min-height: 115px !important;
+        padding: 9px 2px !important;
+    }
+
+    .skill-name {
+        font-size: 11px !important;
+    }
+
+    .skill-card p {
+        font-size: 9px !important;
+    }
+
+    .character-area {
+        min-height: 300px !important;
+    }
+
+    .character {
+        transform: scale(0.65) !important;
+    }
+}
