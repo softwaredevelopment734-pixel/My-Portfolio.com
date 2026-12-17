@@ -2943,3 +2943,226 @@ P
         animation: none !important;
     }
 }
+/* =========================================
+   MOBILE SKILLS - NEW PROFESSIONAL LAYOUT
+========================================= */
+
+@media (max-width: 650px) {
+
+    .skills {
+        padding: 65px 5%;
+    }
+
+    .skills-heading {
+        margin-bottom: 35px;
+    }
+
+    /* Two-column skill cards */
+
+    .skills-layout {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 13px;
+        align-items: stretch;
+    }
+
+    /* Remove the two column wrappers visually */
+
+    .left-skills,
+    .right-skills {
+        display: contents;
+    }
+
+    /* Arrange cards in correct order */
+
+    .left-skills .skill-card:nth-child(1) {
+        order: 1;
+    }
+
+    .right-skills .skill-card:nth-child(1) {
+        order: 2;
+    }
+
+    .left-skills .skill-card:nth-child(2) {
+        order: 3;
+    }
+
+    .right-skills .skill-card:nth-child(2) {
+        order: 4;
+    }
+
+    .left-skills .skill-card:nth-child(3) {
+        order: 5;
+    }
+
+    .right-skills .skill-card:nth-child(3) {
+        order: 6;
+    }
+
+    .skill-card {
+        width: 100%;
+        min-height: 112px;
+        padding: 12px 6px;
+        border-radius: 13px;
+    }
+
+    .skill-icon {
+        font-size: 1.6rem;
+    }
+
+    .skill-name {
+        font-size: 0.85rem;
+    }
+
+    .skill-card p {
+        font-size: 0.68rem;
+    }
+
+    /* Cartoon below all six cards */
+
+    .character-area {
+        order: 7;
+        grid-column: 1 / -1;
+
+        min-height: 390px;
+        width: 100%;
+
+        margin-top: 20px;
+        overflow: visible;
+    }
+
+    .character {
+        transform: scale(0.95);
+        transform-origin: center center;
+    }
+
+    .character-glow {
+        width: 85%;
+        max-width: 320px;
+    }
+
+    .character-rings {
+        width: 80%;
+        max-width: 290px;
+    }
+
+    .character-platform {
+        bottom: 15px;
+    }
+
+    .character-message {
+        bottom: -5px;
+        font-size: 0.75rem;
+    }
+
+}
+
+/* Smaller phones */
+
+@media (max-width: 380px) {
+
+    .skills-layout {
+        gap: 9px;
+    }
+
+    .skill-card {
+        min-height: 100px;
+        padding: 9px 4px;
+    }
+
+    .skill-name {
+        font-size: 0.76rem;
+    }
+
+    .skill-card p {
+        font-size: 0.62rem;
+    }
+
+    .character-area {
+        min-height: 350px;
+    }
+
+    .character {
+        transform: scale(0.85);
+    }
+
+}
+/* =========================================
+   MOBILE SKILLS SECTION - NEW LAYOUT
+========================================= */
+
+@media screen and (max-width: 650px) {
+
+    .skills-layout {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 22px 12px !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        padding: 15px 12px !important;
+        align-items: start !important;
+    }
+
+    /* Remove the two side-column wrappers */
+    .left-skills,
+    .right-skills {
+        display: contents !important;
+    }
+
+    /* Skill cards */
+    .skill-card {
+        width: 100% !important;
+        min-width: 0 !important;
+        min-height: 145px !important;
+        margin: 0 !important;
+        padding: 15px 8px !important;
+        box-sizing: border-box !important;
+    }
+
+    /* Cartoon gets its own full-width row */
+    .character-area {
+        grid-column: 1 / -1 !important;
+        grid-row: 4 !important;
+        width: 100% !important;
+        min-height: 360px !important;
+        margin: 15px auto 0 !important;
+        display: flex !important;
+        justify-content: center !important;
+        align-items: center !important;
+        overflow: visible !important;
+    }
+
+    .character {
+        transform: scale(0.85) !important;
+        transform-origin: center center !important;
+    }
+
+    .character-message {
+        bottom: 5px !important;
+    }
+
+}
+
+/* Smaller mobile screens */
+
+@media screen and (max-width: 380px) {
+
+    .skills-layout {
+        gap: 15px 9px !important;
+        padding: 12px 8px !important;
+    }
+
+    .skill-card {
+        min-height: 135px !important;
+        padding: 12px 5px !important;
+    }
+
+    .character-area {
+        min-height: 330px !important;
+    }
+
+    .character {
+        transform: scale(0.75) !important;
+    }
+
+}
